@@ -1,0 +1,1017 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <!-- Basic Meta -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Foodie | Premium Food Ordering</title>
+
+    <meta name="description" content="Premium Food Ordering Website">
+    <meta name="keywords" content="Food, Restaurant, Delivery">
+    <meta name="author" content="Aditya">
+
+    <!-- Google Fonts -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Remix Icons -->
+
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css"
+    rel="stylesheet"/>
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- =========================
+     LOADER
+========================== -->
+<!-- 
+<div class="loader" id="loader">
+    <div class="spinner"></div>
+</div> -->
+
+
+<!-- =========================
+      HEADER
+========================== -->
+
+<header class="header">
+
+    <nav class="navbar container">
+
+        <div class="logo">
+            <i class="ri-restaurant-2-fill"></i>
+            Foodie
+        </div>
+
+        <ul class="nav-links">
+
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Restaurants</a></li>
+            <li><a href="#">Offers</a></li>
+            <li><a href="#">Orders</a></li>
+
+        </ul>
+
+        <div class="nav-icons">
+
+    <i class="ri-search-line"></i>
+    <div class="wishlist-icon-container">
+
+    <i class="ri-heart-line" id="wishlistIcon"></i>
+
+    <span id="wishlistCount">0</span>
+
+</div>
+    <div class="cart-icon-container">
+
+    <i class="ri-shopping-cart-line" id="cartBtn"></i>
+
+    <span id="cartCount">0</span>
+
+</div>
+
+<div class="notification-container">
+
+    <i class="ri-notification-3-line" id="notificationBtn"></i>
+
+    <span class="notification-badge">
+
+        3
+
+    </span>
+
+    <div class="notification-panel" id="notificationPanel">
+
+        <h3>Notifications</h3>
+
+        <div class="notification-item">
+
+            🍕 Your order has been confirmed.
+
+        </div>
+
+        <div class="notification-item">
+
+            🎉 Flat 50% off on pizzas today.
+
+        </div>
+
+        <div class="notification-item">
+
+            🚚 Your delivery partner is nearby.
+
+        </div>
+
+    </div>
+
+</div>
+    <div class="profile-container">
+
+    <i class="ri-user-line" id="profileBtn"></i>
+
+    <div class="profile-dropdown" id="profileDropdown">
+
+        <a href="#">
+
+            <i class="ri-user-3-line"></i>
+
+            My Profile
+
+        </a>
+
+        <a href="#">
+
+            <i class="ri-file-list-3-line"></i>
+
+            Orders
+
+        </a>
+
+        <a href="#">
+
+            <i class="ri-heart-line"></i>
+
+            Wishlist
+
+        </a>
+
+        <a href="#">
+
+            <i class="ri-settings-3-line"></i>
+
+            Settings
+
+        </a>
+
+        <a href="login.html">
+
+            <i class="ri-logout-box-r-line"></i>
+
+            Logout
+
+        </a>
+
+    </div>
+
+</div>
+
+    <button id="themeBtn">
+        <i class="ri-moon-fill"></i>
+    </button>
+
+    <button id="menuBtn" class="menu-btn">
+
+        <i class="ri-menu-3-line"></i>
+
+    </button>
+
+</div>
+
+    </nav>
+
+</header>
+
+
+
+<!-- =========================
+      HERO
+========================== -->
+
+<section class="hero">
+
+    <div class="hero-blob hero-blob-1"></div>
+    <div class="hero-blob hero-blob-2"></div>
+
+    <div class="hero-content">
+
+        <span class="tag">
+            🍔 India's Premium Food Delivery
+        </span>
+
+        <h1>
+
+            Delicious Food
+            <br>
+            Delivered Faster
+            <br>
+            Than Ever
+
+        </h1>
+
+        <p>
+
+            Order from thousands of restaurants
+            and enjoy premium dining experience
+            at your doorstep.
+
+        </p>
+
+        <div class="search-box">
+
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Search food or restaurants">
+
+    <button>
+
+        <i class="ri-search-line"></i>
+        Search
+
+    </button>
+
+    <div class="search-suggestions" id="searchSuggestions">
+
+    </div>
+
+</div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================
+      CATEGORIES
+========================== -->
+
+<section class="categories container">
+
+    <h2>Popular Categories</h2>
+
+    <div class="category-grid">
+
+        <div class="category-card">
+            🍕
+            <h3>Pizza</h3>
+        </div>
+
+        <div class="category-card">
+            🍔
+            <h3>Burger</h3>
+        </div>
+
+        <div class="category-card">
+            🍗
+            <h3>Chicken</h3>
+        </div>
+
+        <div class="category-card">
+            🍜
+            <h3>Noodles</h3>
+        </div>
+
+        <div class="category-card">
+            🍩
+            <h3>Dessert</h3>
+        </div>
+
+        <div class="category-card">
+            🥤
+            <h3>Drinks</h3>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================
+      RESTAURANTS
+========================== -->
+
+<section class="restaurants container">
+
+    <h2>Top Restaurants</h2>
+
+    <div class="restaurant-grid">
+
+        <div class="restaurant-card">
+
+            <img
+            src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800"
+            alt="Restaurant">
+
+            <div class="card-content">
+
+                <h3>Italian House</h3>
+
+                <p>
+                    Pizza • Pasta • Italian
+                </p>
+
+                <div class="card-bottom">
+
+                    <span>⭐ 4.8</span>
+
+                    <span>25 min</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="restaurant-card">
+
+            <img
+            src="https://images.unsplash.com/photo-1552566626-52f8b828add9?w=800"
+            alt="Restaurant">
+
+            <div class="card-content">
+
+                <h3>Spice Garden</h3>
+
+                <p>
+                    Indian • Biryani
+                </p>
+
+                <div class="card-bottom">
+
+                    <span>⭐ 4.7</span>
+
+                    <span>30 min</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="restaurant-card">
+
+            <img
+            src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=800"
+            alt="Restaurant">
+
+            <div class="card-content">
+
+                <h3>Burger Hub</h3>
+
+                <p>
+                    Burgers • Fries
+                </p>
+
+                <div class="card-bottom">
+
+                    <span>⭐ 4.9</span>
+
+                    <span>20 min</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================
+      POPULAR DISHES
+========================== -->
+
+<section class="popular-food container">
+
+    <h2>🍽️ Popular Dishes</h2>
+
+    <div class="food-grid">
+
+        <div class="food-card"
+     data-name="Margherita Pizza"
+     data-price="299"
+     data-image="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=900">
+
+            <div class="food-image">
+
+                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=900" alt="Pizza">
+
+                <button class="favorite-btn wishlist-btn">
+                    <i class="ri-heart-line"></i>
+                </button>
+
+            </div>
+
+            <div class="food-content">
+
+                <h3>Margherita Pizza</h3>
+
+                <p>Classic Italian pizza with fresh mozzarella.</p>
+
+                <div class="food-meta">
+
+                    <span>⭐ 4.8</span>
+
+                    <span>🔥 650 cal</span>
+
+                </div>
+
+                <div class="food-bottom">
+
+                    <span class="food-price">₹299</span>
+
+                    <button class="add-btn add-to-cart">
+                        <i class="ri-add-line"></i>
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="food-card"
+     data-name="Cheese Burger"
+     data-price="199"
+     data-image="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=900">
+
+            <div class="food-image">
+
+                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=900" alt="Burger">
+
+                <button class="favorite-btn wishlist-btn">
+                    <i class="ri-heart-line"></i>
+                </button>
+
+            </div>
+
+            <div class="food-content">
+
+                <h3>Cheese Burger</h3>
+
+                <p>Juicy double patty with cheddar cheese.</p>
+
+                <div class="food-meta">
+
+                    <span>⭐ 4.7</span>
+
+                    <span>🔥 550 cal</span>
+
+                </div>
+
+                <div class="food-bottom">
+
+                    <span class="food-price">₹199</span>
+
+                    <button class="add-btn add-to-cart">
+                        <i class="ri-add-line"></i>
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="food-card"
+     data-name="Hakka Noodles"
+     data-price="249"
+     data-image="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=900">
+
+            <div class="food-image">
+
+                <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=900" alt="Noodles">
+
+                <button class="favorite-btn wishlist-btn">
+                    <i class="ri-heart-line"></i>
+                </button>
+
+            </div>
+
+            <div class="food-content">
+
+                <h3>Hakka Noodles</h3>
+
+                <p>Spicy noodles tossed with vegetables.</p>
+
+                <div class="food-meta">
+
+                    <span>⭐ 4.9</span>
+
+                    <span>🔥 450 cal</span>
+
+                </div>
+
+                <div class="food-bottom">
+
+                    <span class="food-price">₹249</span>
+
+                    <button class="add-btn add-to-cart">
+                        <i class="ri-add-line"></i>
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+      TODAY'S DEALS
+========================== -->
+
+<section class="deals container">
+
+    <h2>🔥 Today's Hot Deals</h2>
+
+    <div class="deals-grid">
+
+        <div class="deal-card">
+
+            <span class="discount">50% OFF</span>
+
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=900" alt="Pizza">
+
+            <div class="deal-content">
+
+                <h3>Farmhouse Pizza</h3>
+
+                <p>Loaded with fresh vegetables & cheese.</p>
+
+                <div class="price-row">
+
+                    <span class="old-price">₹499</span>
+
+                    <span class="new-price">₹249</span>
+
+                </div>
+
+                <button>Order Now</button>
+
+            </div>
+
+        </div>
+
+        <div class="deal-card">
+
+            <span class="discount">40% OFF</span>
+
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=900" alt="Burger">
+
+            <div class="deal-content">
+
+                <h3>Cheese Burger</h3>
+
+                <p>Double patty with crispy fries.</p>
+
+                <div class="price-row">
+
+                    <span class="old-price">₹349</span>
+
+                    <span class="new-price">₹199</span>
+
+                </div>
+
+                <button>Order Now</button>
+
+            </div>
+
+        </div>
+
+        <div class="deal-card">
+
+            <span class="discount">35% OFF</span>
+
+            <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?w=900" alt="Chicken Biryani">
+
+            <div class="deal-content">
+
+                <h3>Chicken Biryani</h3>
+
+                <p>Authentic dum biryani with raita.</p>
+
+                <div class="price-row">
+
+                    <span class="old-price">₹399</span>
+
+                    <span class="new-price">₹259</span>
+
+                </div>
+
+                <button>Order Now</button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- =========================
+      TESTIMONIALS
+========================== -->
+
+<section class="testimonials container">
+
+    <h2>⭐ What Our Customers Say</h2>
+
+    <div class="testimonial-grid">
+
+        <div class="testimonial-card">
+
+            <div class="testimonial-header">
+
+                <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Customer">
+
+                <div>
+
+                    <h3>Rahul Sharma</h3>
+
+                    <span>Delhi</span>
+
+                </div>
+
+            </div>
+
+            <p>
+
+                "The delivery was incredibly fast, and the food arrived hot and fresh.
+                Easily one of the best food-ordering experiences I've had."
+
+            </p>
+
+            <div class="stars">
+
+                ⭐⭐⭐⭐⭐
+
+            </div>
+
+        </div>
+
+        <div class="testimonial-card">
+
+            <div class="testimonial-header">
+
+                <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Customer">
+
+                <div>
+
+                    <h3>Priya Verma</h3>
+
+                    <span>Mumbai</span>
+
+                </div>
+
+            </div>
+
+            <p>
+
+                "Beautiful interface, amazing discounts, and excellent restaurant choices.
+                I use it almost every weekend."
+
+            </p>
+
+            <div class="stars">
+
+                ⭐⭐⭐⭐⭐
+
+            </div>
+
+        </div>
+
+        <div class="testimonial-card">
+
+            <div class="testimonial-header">
+
+                <img src="https://randomuser.me/api/portraits/men/65.jpg" alt="Customer">
+
+                <div>
+
+                    <h3>Aman Singh</h3>
+
+                    <span>Bengaluru</span>
+
+                </div>
+
+            </div>
+
+            <p>
+
+                "The dark mode and smooth animations make this app feel premium.
+                Ordering food has never been easier."
+
+            </p>
+
+            <div class="stars">
+
+                ⭐⭐⭐⭐⭐
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- =========================
+      DOWNLOAD APP
+========================== -->
+
+<section class="app-section">
+
+    <div class="container app-container">
+
+        <div class="app-content">
+
+            <span class="app-tag">
+                📱 Download Our App
+            </span>
+
+            <h2>
+
+                Order Food
+                <br>
+                Anytime, Anywhere
+
+            </h2>
+
+            <p>
+
+                Download our mobile app and enjoy lightning-fast
+                deliveries, exclusive discounts, and seamless ordering.
+
+            </p>
+
+            <div class="app-stats">
+
+                <div class="stat">
+
+                    <h3>10M+</h3>
+
+                    <p>Downloads</p>
+
+                </div>
+
+                <div class="stat">
+
+                    <h3>5000+</h3>
+
+                    <p>Restaurants</p>
+
+                </div>
+
+                <div class="stat">
+
+                    <h3>4.9 ★</h3>
+
+                    <p>Rating</p>
+
+                </div>
+
+            </div>
+
+            <div class="store-buttons">
+
+                <button class="store-btn">
+
+                    <i class="ri-google-play-fill"></i>
+
+                    Google Play
+
+                </button>
+
+                <button class="store-btn apple">
+
+                    <i class="ri-apple-fill"></i>
+
+                    App Store
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="phone-mockup">
+
+            <div class="phone">
+
+                <div class="screen">
+
+                    🍕 🍔 🍟
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- =========================
+      NEWSLETTER
+========================== -->
+
+<!-- =========================
+      NEWSLETTER
+========================== -->
+
+<section class="newsletter">
+
+    <div class="newsletter-bg"></div>
+
+    <div class="container newsletter-container">
+
+        <span class="newsletter-tag">
+
+            🎉 Stay Updated
+
+        </span>
+
+        <h2>
+
+            Get Exclusive Deals
+            <br>
+            Delivered To Your Inbox
+
+        </h2>
+
+        <p>
+
+            Subscribe and receive special discounts,
+            new restaurant launches, and exciting offers.
+
+        </p>
+
+        <form class="newsletter-form">
+
+            <input
+                type="email"
+                placeholder="Enter your email address"
+            >
+
+            <button>
+
+                Subscribe
+
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+
+
+
+<!-- =========================
+      FOOTER
+========================== -->
+
+<!-- =========================
+      FOOTER
+========================== -->
+
+<footer class="footer">
+
+    <div class="container footer-grid">
+
+        <div class="footer-col">
+
+            <h2 class="footer-logo">
+
+                🍔 Foodie
+
+            </h2>
+
+            <p>
+
+                Bringing delicious food from thousands of restaurants right to your doorstep.
+
+            </p>
+
+        </div>
+
+        <div class="footer-col">
+
+            <h3>Company</h3>
+
+            <a href="#">About Us</a>
+            <a href="#">Careers</a>
+            <a href="#">Blog</a>
+            <a href="#">Contact</a>
+
+        </div>
+
+        <div class="footer-col">
+
+            <h3>Support</h3>
+
+            <a href="#">FAQs</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms & Conditions</a>
+            <a href="#">Help Center</a>
+
+        </div>
+
+        <div class="footer-col">
+
+            <h3>Follow Us</h3>
+
+            <div class="social-icons">
+
+                <i class="ri-instagram-line"></i>
+                <i class="ri-twitter-x-line"></i>
+                <i class="ri-facebook-circle-line"></i>
+                <i class="ri-linkedin-box-line"></i>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        © 2026 Foodie. All Rights Reserved.
+
+    </div>
+
+</footer>
+
+<!-- =========================
+      CART PANEL
+========================== -->
+
+<div class="cart-panel" id="cartPanel">
+
+    <div class="cart-header">
+
+        <h2>Your Cart</h2>
+
+        <button id="closeCart">
+
+            <i class="ri-close-line"></i>
+
+        </button>
+
+    </div>
+
+    <div class="cart-items" id="cartItems">
+
+        
+        
+
+    </div>
+
+    <div class="cart-footer">
+
+        <div class="cart-total">
+
+            <span>Total</span>
+
+            <strong id="cartTotal">₹0</strong>
+
+        </div>
+
+        <button class="checkout-btn">
+
+            Checkout
+
+        </button>
+
+    </div>
+
+</div>
+
+<div class="overlay" id="overlay"></div>
+<div class="toast" id="toast">
+
+    <i class="ri-checkbox-circle-fill"></i>
+
+    <span id="toastMessage">
+
+        Added successfully
+
+    </span>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
